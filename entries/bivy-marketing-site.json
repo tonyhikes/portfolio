@@ -10,5 +10,25 @@
 	"sites": [
 		"personal"
 	],
-	"order": 30
+	"order": 30,
+	"media": [
+		{
+			"src": "captures/bivy-marketing-site.jpg",
+			"alt": "Full-page picture of bivystick.com",
+			"kind": "capture",
+			"device": "desktop"
+		},
+		{
+			"src": "captures/bivy-marketing-site-tablet.jpg",
+			"alt": "Full-page picture of bivystick.com on a tablet",
+			"kind": "capture",
+			"device": "tablet"
+		},
+		{
+			"src": "captures/bivy-marketing-site-mobile.jpg",
+			"alt": "Full-page picture of bivystick.com on a phone",
+			"kind": "capture",
+			"device": "mobile"
+		}
+	]
 }
