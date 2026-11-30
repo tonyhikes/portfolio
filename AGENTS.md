@@ -14,6 +14,7 @@ The shared content store for Tony's portfolio: one JSON file per piece of work i
 
 - Check entries: `npm run check` (Node 18+, no install needed).
 - Publishing: a push to `main` runs the check, then calls the Vercel deploy hooks for both sites.
+- Website pictures: `tools/capture-sites.mjs` takes desktop, tablet and phone captures of each website entry (README, "Website pictures"). Run it on a machine with internet, such as Tony's Mac, whenever a site changes or a new site entry is added.
 
 ## Rules for this project
 
