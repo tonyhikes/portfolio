@@ -51,7 +51,7 @@ const HIDE_CSS = `
 // kept, up to MAX (CSS px). A picture can't be taller than LIMIT real
 // pixels, so a long page at phone size is taken at a lower density instead
 // of being cut off.
-const MAX = 16000;
+const MAX = 20000;
 const LIMIT = 16000;
 const DEVICES = [
 	{ device: "desktop", suffix: "", width: 1280, height: 800, scale: 1, mobile: false },
