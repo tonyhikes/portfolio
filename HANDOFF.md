@@ -16,7 +16,9 @@ Tony's shared portfolio "database": one file per piece of work, feeding both ant
 
 ## Where work stopped
 
-First version is done. Added website pictures (desktop, tablet, phone) so the sites show a still copy instead of a live iframe; see "Website pictures" in `README.md`. The tool and first captures are on branch `claude/project-thread-7bonld` (captures taken on Tony's Mac), not yet on `main`.
+Website pictures are done: 12 captures (desktop, tablet, phone for the four website entries), taken on Tony's Mac and checked by eye. See "Website pictures" in `README.md` for what they are, how to retake them and the problems already fixed. All on branch `claude/project-thread-7bonld`, not yet on `main`.
+
+Open: Tony saw a double scroll (the page scrolls, and the picture scrolls inside its own box). Fix it in the site that shows the pictures: show the picture at full height with no inner scroll box (README, "Showing the pictures on a site").
 
 ## Next steps
 

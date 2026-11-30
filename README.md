@@ -77,6 +77,15 @@ npm run check
 
 Then look at the new pictures in `media/captures/`. If one still shows a pop-up, add the service's name to `BLOCK` (or a CSS selector to `HIDE_CSS`) at the top of the tool and run it again for that id. Commit and push.
 
+What to look for in each picture: no cookie banner, chat bubble, accessibility button or sign-up pop-up, and no blank blocks where images or cards should be. Pages longer than the limit (7,000 px desktop, 9,000 px tablet and phone) are cut off at the bottom on purpose.
+
+Already handled in the tool, so you don't have to rediscover them:
+
+- **Substack** (the newsletter): its "Discover more from…" sign-up pop-up, the contents tab on the left and the like/share bar that floats over phone pictures are hidden in `HIDE_CSS`.
+- **Blank blocks on long pages** (seen on the Bivy blog at phone size): the tool makes the browser window as tall as the page before taking the picture, which makes the browser draw everything.
+
+**Showing the pictures on a site:** put the picture in the page at its full height, with no scroll box of its own, so the page's scroll is the only one. A fixed-height box that scrolls inside a scrolling page gives visitors two scrollbars.
+
 Easiest way: ask Claude to "retake the portfolio site pictures on my Mac". It runs these steps there for you.
 
 ## Check your entries
