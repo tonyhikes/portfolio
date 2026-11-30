@@ -9,5 +9,25 @@
 	"sites": [
 		"personal"
 	],
-	"order": 10
+	"order": 10,
+	"media": [
+		{
+			"src": "captures/alz-amateurs-newsletter.jpg",
+			"alt": "Full-page picture of newsletter.alzamateurs.com",
+			"kind": "capture",
+			"device": "desktop"
+		},
+		{
+			"src": "captures/alz-amateurs-newsletter-tablet.jpg",
+			"alt": "Full-page picture of newsletter.alzamateurs.com on a tablet",
+			"kind": "capture",
+			"device": "tablet"
+		},
+		{
+			"src": "captures/alz-amateurs-newsletter-mobile.jpg",
+			"alt": "Full-page picture of newsletter.alzamateurs.com on a phone",
+			"kind": "capture",
+			"device": "mobile"
+		}
+	]
 }

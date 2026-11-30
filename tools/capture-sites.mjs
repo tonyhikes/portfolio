@@ -43,6 +43,7 @@ const HIDE_CSS = `
 	[class*="livechat" i], [id*="hubspot-messages" i], [class*="userway" i], [id*="userway" i],
 	[class*="accessibility-widget" i], [aria-label*="accessibility" i][role="button"],
 	[class*="newsletter-popup" i], [class*="popup-overlay" i], [class*="modal-backdrop" i],
+	[class*="subscribeDialog" i], button[class*="trigger-"][class*="fixed-"], [class*="mobile-footer-ufi"], /* Substack: subscribe pop-up, contents tab, phone like/share bar */
 	iframe[src*="chat" i], iframe[title*="chat" i] { display: none !important; visibility: hidden !important; }
 	html, body { overflow: visible !important; }
 `;
@@ -112,7 +113,13 @@ async function main() {
 					window.scrollTo(0, 0);
 				}, d.max);
 				await page.waitForTimeout(800);
-				const height = Math.min(await page.evaluate(() => document.documentElement.scrollHeight), d.max);
+				const pageHeight = () => page.evaluate(() => document.documentElement.scrollHeight);
+				// Make the window as tall as the page before the picture. A plain
+				// full-page shot can leave parts of long pages unpainted (blank
+				// grey blocks on the Bivy blog at phone size).
+				await page.setViewportSize({ width: d.width, height: Math.min(await pageHeight(), d.max) });
+				await page.waitForTimeout(1500);
+				const height = Math.min(await pageHeight(), d.max);
 				const rel = `captures/${entry.id}${d.suffix}.jpg`;
 				await page.screenshot({
 					path: join(root, "media", rel),

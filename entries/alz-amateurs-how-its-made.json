@@ -10,5 +10,25 @@
 	"sites": [
 		"personal"
 	],
-	"order": 20
+	"order": 20,
+	"media": [
+		{
+			"src": "captures/alz-amateurs-how-its-made.jpg",
+			"alt": "Full-page picture of alzamateurs.com",
+			"kind": "capture",
+			"device": "desktop"
+		},
+		{
+			"src": "captures/alz-amateurs-how-its-made-tablet.jpg",
+			"alt": "Full-page picture of alzamateurs.com on a tablet",
+			"kind": "capture",
+			"device": "tablet"
+		},
+		{
+			"src": "captures/alz-amateurs-how-its-made-mobile.jpg",
+			"alt": "Full-page picture of alzamateurs.com on a phone",
+			"kind": "capture",
+			"device": "mobile"
+		}
+	]
 }
