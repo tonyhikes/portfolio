@@ -10,18 +10,19 @@ Tony's shared portfolio "database": one file per piece of work, feeding both ant
 
 ## Where things stand
 
-- 17 entries: the 13 work samples from anthonyrosen.com's `/work-samples` page (`personal`) and the 4 case studies from the tonyissolid.com redesign (`solid`). Text was copied as-is from the sites.
-- Both sites have a pull request that reads from this repo instead of their own hard-coded lists. Neither site looks different yet.
+- 40 entries. `personal` (36): the 13 work samples, plus the 23 Kepro and Science pieces from the old anthonyrosen.com portfolio with all their images (about 76 MB in `media/`). `solid` (4): the tonyissolid.com case studies. Text was copied as-is from the sites and from Tony's "two-way index" design.
+- anthonyrosen.com's work samples and new portfolio page, and tonyissolid.com's case studies, read from here (pull requests open on both sites).
+- `media/` also holds images no entry uses yet (RxExplorer, two Science images). They're kept on purpose.
 
 ## Where work stopped
 
-First version is done. No media is stored yet.
+First version is done.
 
 ## Next steps
 
-1. Move the anthonyrosen.com portfolio view (`PortfolioV2.astro` and its ~76 MB in `public/portfolio/`) into entries plus `media/`.
-2. Decide which entries should show on both sites (for example the Bivy work).
-3. Fill in `year` and `client` where Tony confirms them. Instagram and YouTube samples have no client set because it wasn't stated anywhere.
+1. Decide which entries should show on both sites (for example the Bivy work).
+2. Fill in `year`, `hat` and `client` where Tony confirms them. The Bivy Instagram and YouTube samples were placed under "Bivy · ACR Electronics" following Tony's design. Confirm that.
+3. Add Bivy and side-project pieces once their files exist (the design lists packaging, labeling and app screens).
 4. Optional: add a free Git-based editor (Decap CMS) so Tony can add entries with a form.
 
 ## Waiting on Tony

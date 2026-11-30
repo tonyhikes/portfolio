@@ -1,0 +1,44 @@
+{
+	"id": "org-charts",
+	"title": "Org Charts",
+	"type": "infographic",
+	"client": "Kepro",
+	"collection": "Kepro · Proposal",
+	"hat": "Design",
+	"summary": "Role and reporting structures that keep reviewers oriented as complexity grows.",
+	"tags": [],
+	"sites": [
+		"personal"
+	],
+	"order": 360,
+	"media": [
+		{
+			"src": "org-charts/01.jpg",
+			"alt": "Org chart 01"
+		},
+		{
+			"src": "org-charts/02.jpg",
+			"alt": "Org chart 02"
+		},
+		{
+			"src": "org-charts/03.jpg",
+			"alt": "Org chart 03"
+		},
+		{
+			"src": "org-charts/04.jpg",
+			"alt": "Org chart 04"
+		},
+		{
+			"src": "org-charts/05.jpg",
+			"alt": "Org chart 05"
+		},
+		{
+			"src": "org-charts/06.jpg",
+			"alt": "Org chart 06"
+		},
+		{
+			"src": "org-charts/07.jpg",
+			"alt": "Org chart 07"
+		}
+	]
+}

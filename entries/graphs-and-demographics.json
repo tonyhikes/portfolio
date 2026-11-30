@@ -1,0 +1,44 @@
+{
+	"id": "graphs-and-demographics",
+	"title": "Graphs and Demographics",
+	"type": "infographic",
+	"client": "Kepro",
+	"collection": "Kepro · Proposal",
+	"hat": "Design",
+	"summary": "Charts and demographic layouts built to stay credible, legible, and calm.",
+	"tags": [],
+	"sites": [
+		"personal"
+	],
+	"order": 330,
+	"media": [
+		{
+			"src": "graphs-and-demographics/01.jpg",
+			"alt": "Chart 01"
+		},
+		{
+			"src": "graphs-and-demographics/02.jpg",
+			"alt": "Chart 02"
+		},
+		{
+			"src": "graphs-and-demographics/03.jpg",
+			"alt": "Chart 03"
+		},
+		{
+			"src": "graphs-and-demographics/04.jpg",
+			"alt": "Chart 04"
+		},
+		{
+			"src": "graphs-and-demographics/05.jpg",
+			"alt": "Chart 05"
+		},
+		{
+			"src": "graphs-and-demographics/06.jpg",
+			"alt": "Chart 06"
+		},
+		{
+			"src": "graphs-and-demographics/07.jpg",
+			"alt": "Chart 07"
+		}
+	]
+}

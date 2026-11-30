@@ -1,0 +1,32 @@
+{
+	"id": "hcqu-fact-sheets",
+	"title": "HCQU Fact Sheets",
+	"type": "print",
+	"client": "Kepro",
+	"collection": "Kepro · Marketing",
+	"hat": "Marketing",
+	"summary": "Scannable one-pagers for complex topics, built to stay clean when imagery arrives later.",
+	"tags": [],
+	"sites": [
+		"personal"
+	],
+	"order": 250,
+	"media": [
+		{
+			"src": "hcqu-fact-sheets/01.jpg",
+			"alt": "Fact sheet 01"
+		},
+		{
+			"src": "hcqu-fact-sheets/02.jpg",
+			"alt": "Fact sheet 02"
+		},
+		{
+			"src": "hcqu-fact-sheets/03.jpg",
+			"alt": "Fact sheet 03"
+		},
+		{
+			"src": "hcqu-fact-sheets/04.jpg",
+			"alt": "Fact sheet 04"
+		}
+	]
+}

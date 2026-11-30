@@ -1,8 +1,9 @@
 {
 	"id": "bivy-smartphone-blog-post",
 	"title": "Blog post: Why your smartphone can’t replace a dedicated satellite communicator for the outdoors",
-	"type": "blog-post",
+	"type": "writing",
 	"client": "ACR Electronics · Bivy",
+	"collection": "Bivy · ACR Electronics",
 	"url": "https://bivystick.com/why-your-smartphone-cant-replace-a-dedicated-satellite-communicator-for-the-outdoors/",
 	"tags": [],
 	"sites": [

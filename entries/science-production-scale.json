@@ -1,0 +1,19 @@
+{
+	"id": "science-production-scale",
+	"title": "Production scale",
+	"type": "infographic",
+	"client": "AAAS · Science Magazine",
+	"collection": "Science Magazine · Publishing",
+	"hat": "Operations",
+	"tags": [],
+	"sites": [
+		"personal"
+	],
+	"order": 460,
+	"media": [
+		{
+			"src": "publishing-operations/9.jpg",
+			"alt": "Production scale"
+		}
+	]
+}

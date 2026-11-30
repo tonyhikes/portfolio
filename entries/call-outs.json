@@ -1,0 +1,40 @@
+{
+	"id": "call-outs",
+	"title": "Call Outs",
+	"type": "proposal",
+	"client": "Kepro",
+	"collection": "Kepro · Proposal",
+	"hat": "Design",
+	"summary": "Highlight patterns for surfacing proof points and must-read details quickly.",
+	"tags": [],
+	"sites": [
+		"personal"
+	],
+	"order": 290,
+	"media": [
+		{
+			"src": "call-outs/01.jpg",
+			"alt": "Callout 01"
+		},
+		{
+			"src": "call-outs/02.jpg",
+			"alt": "Callout 02"
+		},
+		{
+			"src": "call-outs/03.jpg",
+			"alt": "Callout 03"
+		},
+		{
+			"src": "call-outs/04.jpg",
+			"alt": "Callout 04"
+		},
+		{
+			"src": "call-outs/05.jpg",
+			"alt": "Callout 05"
+		},
+		{
+			"src": "call-outs/06.jpg",
+			"alt": "Callout 06"
+		}
+	]
+}

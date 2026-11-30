@@ -1,0 +1,19 @@
+{
+	"id": "science-publishing-workflow",
+	"title": "Publishing workflow map",
+	"type": "infographic",
+	"client": "AAAS · Science Magazine",
+	"collection": "Science Magazine · Publishing",
+	"hat": "Operations",
+	"tags": [],
+	"sites": [
+		"personal"
+	],
+	"order": 450,
+	"media": [
+		{
+			"src": "publishing-operations/8.jpg",
+			"alt": "Publishing workflow map"
+		}
+	]
+}

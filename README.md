@@ -38,16 +38,18 @@ Or just ask Claude: "add this to my portfolio, show it on both sites."
 | --- | --- | --- |
 | `id` | yes | Same as the file name. Lowercase words joined by dashes. |
 | `title` | yes | The name shown on the site. |
-| `type` | yes | One of `case-study`, `website`, `video`, `newsletter`, `blog-post`, `social`, `design`, `presentation`, `report`, `other`. |
+| `type` | yes | One of `case-study`, `proposal`, `infographic`, `report`, `print`, `presentation`, `campaign`, `video`, `packaging`, `web`, `writing`, `social`, `other`. The portfolio's "By type" view groups on this. |
 | `sites` | yes | Where it shows: `personal`, `solid`, or both. |
 | `order` | yes | Lower numbers show first. Steps of 10 leave room to slot things in. |
 | `client` | no | Who it was for, like `ACR Electronics · Bivy`. |
+| `collection` | no | The group it sits in on the portfolio's "By company" view, like `Kepro · Proposal`. Use the same spelling every time. |
+| `hat` | no | Which hat you wore: `Marketing`, `Product`, `Design`, `Projects`, `Operations`. |
 | `year` | no | A year, like `2024`. |
 | `url` | no | Link to the live piece. |
 | `role` | no | One or two sentences on what you did. |
 | `summary` | no | A short description of the piece. |
 | `tags` | no | Words for filtering later, like `["launch", "outdoor"]`. |
-| `media` | no | Images or video: `[{ "src": "bivy/cover.jpg", "alt": "What it shows" }]`. `src` is a path inside `media/`, or a full URL for files hosted elsewhere (like Cloudflare R2). |
+| `media` | no | Images or video: `[{ "src": "bivy/cover.jpg", "alt": "What it shows" }]`. `src` is a path inside `media/`, or a full URL for files hosted elsewhere (like Cloudflare R2). Add `"group": "MassHealth Reports"` to sort a big set into labelled runs. The first image is the thumbnail. |
 | `caseStudy` | no | The full story: `situation`, `did` (a list), `result`, and an optional `stat` (`value` and `label`). |
 | `overrides` | no | Per-site wording. Anything under `overrides.solid` replaces the shared field on tonyissolid.com only, and the same for `personal`. Site-only fields go here too (Solid's `area` and `areaHref`). |
 

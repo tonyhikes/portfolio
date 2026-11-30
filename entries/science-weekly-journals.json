@@ -1,0 +1,19 @@
+{
+	"id": "science-weekly-journals",
+	"title": "Six weekly journals",
+	"type": "print",
+	"client": "AAAS · Science Magazine",
+	"collection": "Science Magazine · Publishing",
+	"hat": "Operations",
+	"tags": [],
+	"sites": [
+		"personal"
+	],
+	"order": 430,
+	"media": [
+		{
+			"src": "publishing-operations/5.jpg",
+			"alt": "Six weekly journals"
+		}
+	]
+}

@@ -1,0 +1,126 @@
+{
+	"id": "infographics",
+	"title": "Infographics",
+	"type": "infographic",
+	"client": "Kepro",
+	"collection": "Kepro · Proposal",
+	"hat": "Design",
+	"summary": "Complex ideas reduced to clear visual systems without turning into noise.",
+	"tags": [],
+	"sites": [
+		"personal"
+	],
+	"order": 320,
+	"media": [
+		{
+			"src": "infographics/01.jpg",
+			"alt": "Infographic 01",
+			"group": "Infographic designs"
+		},
+		{
+			"src": "infographics/02.jpg",
+			"alt": "Infographic 02",
+			"group": "Infographic designs"
+		},
+		{
+			"src": "infographics/03.jpg",
+			"alt": "Infographic 03",
+			"group": "Infographic designs"
+		},
+		{
+			"src": "infographics/04.jpg",
+			"alt": "Infographic 04",
+			"group": "Infographic designs"
+		},
+		{
+			"src": "infographics/05.jpg",
+			"alt": "Infographic 05",
+			"group": "Infographic designs"
+		},
+		{
+			"src": "infographics/06.jpg",
+			"alt": "Infographic 06",
+			"group": "Infographic designs"
+		},
+		{
+			"src": "infographics/07.jpg",
+			"alt": "Infographic 07",
+			"group": "Infographic designs"
+		},
+		{
+			"src": "infographics/08.jpg",
+			"alt": "Infographic 08",
+			"group": "Infographic designs"
+		},
+		{
+			"src": "infographics/09.jpg",
+			"alt": "Infographic 09",
+			"group": "Infographic designs"
+		},
+		{
+			"src": "infographics/10.jpg",
+			"alt": "Infographic 10",
+			"group": "Infographic designs"
+		},
+		{
+			"src": "infographics/11.jpg",
+			"alt": "Infographic 11",
+			"group": "Infographic designs"
+		},
+		{
+			"src": "infographics/12.jpg",
+			"alt": "Infographic 12",
+			"group": "Additional infographics"
+		},
+		{
+			"src": "infographics/13.jpg",
+			"alt": "Infographic 13",
+			"group": "Additional infographics"
+		},
+		{
+			"src": "infographics/14.jpg",
+			"alt": "Infographic 14",
+			"group": "Additional infographics"
+		},
+		{
+			"src": "infographics/15.jpg",
+			"alt": "Infographic 15",
+			"group": "Additional infographics"
+		},
+		{
+			"src": "infographics/16.jpg",
+			"alt": "Infographic 16",
+			"group": "Additional infographics"
+		},
+		{
+			"src": "infographics/17.jpg",
+			"alt": "Infographic 17",
+			"group": "Additional infographics"
+		},
+		{
+			"src": "infographics/18.jpg",
+			"alt": "Infographic 18",
+			"group": "Additional infographics"
+		},
+		{
+			"src": "infographics/19.jpg",
+			"alt": "Infographic 19",
+			"group": "Additional infographics"
+		},
+		{
+			"src": "infographics/20.jpg",
+			"alt": "Infographic 20",
+			"group": "Additional infographics"
+		},
+		{
+			"src": "infographics/21.jpg",
+			"alt": "Infographic 21",
+			"group": "Additional infographics"
+		},
+		{
+			"src": "infographics/22.jpg",
+			"alt": "Infographic 22",
+			"group": "Additional infographics"
+		}
+	]
+}

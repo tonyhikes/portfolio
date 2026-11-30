@@ -1,0 +1,32 @@
+{
+	"id": "forms-and-applications",
+	"title": "Forms & Applications",
+	"type": "proposal",
+	"client": "Kepro",
+	"collection": "Kepro · Proposal",
+	"hat": "Design",
+	"summary": "Working documents that stay usable and on-brand at the same time.",
+	"tags": [],
+	"sites": [
+		"personal"
+	],
+	"order": 310,
+	"media": [
+		{
+			"src": "forms-and-applications/01.jpg",
+			"alt": "Form 01"
+		},
+		{
+			"src": "forms-and-applications/02.jpg",
+			"alt": "Form 02"
+		},
+		{
+			"src": "forms-and-applications/03.jpg",
+			"alt": "Form 03"
+		},
+		{
+			"src": "forms-and-applications/04.jpg",
+			"alt": "Form 04"
+		}
+	]
+}

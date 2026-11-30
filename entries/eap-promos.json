@@ -1,0 +1,24 @@
+{
+	"id": "eap-promos",
+	"title": "EAP Promos",
+	"type": "print",
+	"client": "Kepro",
+	"collection": "Kepro · Marketing",
+	"hat": "Marketing",
+	"summary": "Benefit-led promotional pieces ready for final imagery and tighter campaign copy.",
+	"tags": [],
+	"sites": [
+		"personal"
+	],
+	"order": 270,
+	"media": [
+		{
+			"src": "eap-promos/01.jpg",
+			"alt": "Promo 01"
+		},
+		{
+			"src": "eap-promos/02.jpg",
+			"alt": "Promo 02"
+		}
+	]
+}

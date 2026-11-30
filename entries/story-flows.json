@@ -1,0 +1,44 @@
+{
+	"id": "story-flows",
+	"title": "Story Flows",
+	"type": "proposal",
+	"client": "Kepro",
+	"collection": "Kepro · Proposal",
+	"hat": "Projects",
+	"summary": "Sequencing systems that help large proposals feel deliberate instead of crowded.",
+	"tags": [],
+	"sites": [
+		"personal"
+	],
+	"order": 300,
+	"media": [
+		{
+			"src": "story-flows/01.jpg",
+			"alt": "Flow 01"
+		},
+		{
+			"src": "story-flows/02.jpg",
+			"alt": "Flow 02"
+		},
+		{
+			"src": "story-flows/03.jpg",
+			"alt": "Flow 03"
+		},
+		{
+			"src": "story-flows/04.jpg",
+			"alt": "Flow 04"
+		},
+		{
+			"src": "story-flows/05.jpg",
+			"alt": "Flow 05"
+		},
+		{
+			"src": "story-flows/06.jpg",
+			"alt": "Flow 06"
+		},
+		{
+			"src": "story-flows/07.jpg",
+			"alt": "Flow 07"
+		}
+	]
+}

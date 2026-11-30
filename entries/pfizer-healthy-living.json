@@ -1,0 +1,32 @@
+{
+	"id": "pfizer-healthy-living",
+	"title": "Pfizer Healthy Living",
+	"type": "campaign",
+	"client": "Kepro · Pfizer",
+	"collection": "Kepro · Marketing",
+	"hat": "Marketing",
+	"summary": "Audience-facing campaign materials shaped for trust, clarity, and an orderly reading flow.",
+	"tags": [],
+	"sites": [
+		"personal"
+	],
+	"order": 240,
+	"media": [
+		{
+			"src": "pfizer-healthy-living/01.jpg",
+			"alt": "Campaign piece 01"
+		},
+		{
+			"src": "pfizer-healthy-living/02.jpg",
+			"alt": "Campaign piece 02"
+		},
+		{
+			"src": "pfizer-healthy-living/03.jpg",
+			"alt": "Campaign piece 03"
+		},
+		{
+			"src": "pfizer-healthy-living/04.jpg",
+			"alt": "Campaign piece 04"
+		}
+	]
+}

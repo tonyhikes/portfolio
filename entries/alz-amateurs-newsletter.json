@@ -1,8 +1,9 @@
 {
 	"id": "alz-amateurs-newsletter",
 	"title": "Newsletter: Alzheimer's for Amateurs",
-	"type": "newsletter",
+	"type": "writing",
 	"client": "Alzheimer's for Amateurs",
+	"collection": "Projects",
 	"url": "https://newsletter.alzamateurs.com/p/the-brains-cleanup-crew-is-becoming",
 	"tags": [],
 	"sites": [

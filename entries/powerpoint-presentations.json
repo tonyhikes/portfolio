@@ -1,0 +1,331 @@
+{
+	"id": "powerpoint-presentations",
+	"title": "PowerPoint Presentations",
+	"type": "presentation",
+	"client": "Kepro",
+	"collection": "Kepro · Marketing",
+	"hat": "Marketing",
+	"summary": "Narrative deck systems for leadership, partners, and internal alignment work.",
+	"tags": [],
+	"sites": [
+		"personal"
+	],
+	"order": 230,
+	"media": [
+		{
+			"src": "powerpoint-presentations/01.jpeg",
+			"alt": "Slide 01",
+			"group": "Deck layouts"
+		},
+		{
+			"src": "powerpoint-presentations/02.jpeg",
+			"alt": "Slide 02",
+			"group": "Deck layouts"
+		},
+		{
+			"src": "powerpoint-presentations/03.jpeg",
+			"alt": "Slide 03",
+			"group": "Deck layouts"
+		},
+		{
+			"src": "powerpoint-presentations/04.jpeg",
+			"alt": "Slide 04",
+			"group": "Deck layouts"
+		},
+		{
+			"src": "powerpoint-presentations/05.jpeg",
+			"alt": "Slide 05",
+			"group": "Deck layouts"
+		},
+		{
+			"src": "powerpoint-presentations/06.jpeg",
+			"alt": "Slide 06",
+			"group": "Deck layouts"
+		},
+		{
+			"src": "powerpoint-presentations/07.jpeg",
+			"alt": "Slide 07",
+			"group": "Deck layouts"
+		},
+		{
+			"src": "powerpoint-presentations/08.jpeg",
+			"alt": "Slide 08",
+			"group": "Deck layouts"
+		},
+		{
+			"src": "powerpoint-presentations/09.jpeg",
+			"alt": "Slide 09",
+			"group": "Deck layouts"
+		},
+		{
+			"src": "powerpoint-presentations/10.jpeg",
+			"alt": "Slide 10",
+			"group": "Deck layouts"
+		},
+		{
+			"src": "powerpoint-presentations/11.jpeg",
+			"alt": "Slide 11",
+			"group": "Deck layouts"
+		},
+		{
+			"src": "powerpoint-presentations/12.jpeg",
+			"alt": "Slide 12",
+			"group": "Deck layouts"
+		},
+		{
+			"src": "powerpoint-presentations/13.jpeg",
+			"alt": "Slide 13",
+			"group": "Deck layouts"
+		},
+		{
+			"src": "powerpoint-presentations/14.jpeg",
+			"alt": "Slide 14",
+			"group": "Deck layouts"
+		},
+		{
+			"src": "powerpoint-presentations/15.jpeg",
+			"alt": "Slide 15",
+			"group": "Deck layouts"
+		},
+		{
+			"src": "powerpoint-presentations/16.jpeg",
+			"alt": "Slide 16",
+			"group": "Deck layouts"
+		},
+		{
+			"src": "powerpoint-presentations/17.jpeg",
+			"alt": "Slide 17",
+			"group": "Deck layouts"
+		},
+		{
+			"src": "powerpoint-presentations/18.jpeg",
+			"alt": "Slide 18",
+			"group": "Deck layouts"
+		},
+		{
+			"src": "powerpoint-presentations/19.jpeg",
+			"alt": "Slide 19",
+			"group": "Deck layouts"
+		},
+		{
+			"src": "powerpoint-presentations/20.jpeg",
+			"alt": "Slide 20",
+			"group": "Deck layouts"
+		},
+		{
+			"src": "powerpoint-presentations/21.jpeg",
+			"alt": "Slide 21",
+			"group": "Supporting slides"
+		},
+		{
+			"src": "powerpoint-presentations/22.jpeg",
+			"alt": "Slide 22",
+			"group": "Supporting slides"
+		},
+		{
+			"src": "powerpoint-presentations/23.jpeg",
+			"alt": "Slide 23",
+			"group": "Supporting slides"
+		},
+		{
+			"src": "powerpoint-presentations/24.jpeg",
+			"alt": "Slide 24",
+			"group": "Supporting slides"
+		},
+		{
+			"src": "powerpoint-presentations/25.jpeg",
+			"alt": "Slide 25",
+			"group": "Supporting slides"
+		},
+		{
+			"src": "powerpoint-presentations/26.jpeg",
+			"alt": "Slide 26",
+			"group": "Supporting slides"
+		},
+		{
+			"src": "powerpoint-presentations/27.jpeg",
+			"alt": "Slide 27",
+			"group": "Supporting slides"
+		},
+		{
+			"src": "powerpoint-presentations/28.jpeg",
+			"alt": "Slide 28",
+			"group": "Supporting slides"
+		},
+		{
+			"src": "powerpoint-presentations/29.jpeg",
+			"alt": "Slide 29",
+			"group": "Supporting slides"
+		},
+		{
+			"src": "powerpoint-presentations/30.jpeg",
+			"alt": "Slide 30",
+			"group": "Supporting slides"
+		},
+		{
+			"src": "powerpoint-presentations/31.jpeg",
+			"alt": "Slide 31",
+			"group": "Supporting slides"
+		},
+		{
+			"src": "powerpoint-presentations/32.jpeg",
+			"alt": "Slide 32",
+			"group": "Supporting slides"
+		},
+		{
+			"src": "powerpoint-presentations/33.jpeg",
+			"alt": "Slide 33",
+			"group": "Supporting slides"
+		},
+		{
+			"src": "powerpoint-presentations/34.jpeg",
+			"alt": "Slide 34",
+			"group": "Supporting slides"
+		},
+		{
+			"src": "powerpoint-presentations/35.jpeg",
+			"alt": "Slide 35",
+			"group": "Supporting slides"
+		},
+		{
+			"src": "powerpoint-presentations/36.jpeg",
+			"alt": "Slide 36",
+			"group": "Supporting slides"
+		},
+		{
+			"src": "powerpoint-presentations/37.jpeg",
+			"alt": "Slide 37",
+			"group": "Supporting slides"
+		},
+		{
+			"src": "powerpoint-presentations/38.jpeg",
+			"alt": "Slide 38",
+			"group": "Supporting slides"
+		},
+		{
+			"src": "powerpoint-presentations/39.jpeg",
+			"alt": "Slide 39",
+			"group": "Supporting slides"
+		},
+		{
+			"src": "powerpoint-presentations/40.jpeg",
+			"alt": "Slide 40",
+			"group": "Supporting slides"
+		},
+		{
+			"src": "powerpoint-presentations/41.jpeg",
+			"alt": "Slide 41",
+			"group": "Additional slides"
+		},
+		{
+			"src": "powerpoint-presentations/42.jpeg",
+			"alt": "Slide 42",
+			"group": "Additional slides"
+		},
+		{
+			"src": "powerpoint-presentations/43.jpeg",
+			"alt": "Slide 43",
+			"group": "Additional slides"
+		},
+		{
+			"src": "powerpoint-presentations/44.jpeg",
+			"alt": "Slide 44",
+			"group": "Additional slides"
+		},
+		{
+			"src": "powerpoint-presentations/45.jpeg",
+			"alt": "Slide 45",
+			"group": "Additional slides"
+		},
+		{
+			"src": "powerpoint-presentations/46.jpeg",
+			"alt": "Slide 46",
+			"group": "Additional slides"
+		},
+		{
+			"src": "powerpoint-presentations/47.jpeg",
+			"alt": "Slide 47",
+			"group": "Additional slides"
+		},
+		{
+			"src": "powerpoint-presentations/48.jpeg",
+			"alt": "Slide 48",
+			"group": "Additional slides"
+		},
+		{
+			"src": "powerpoint-presentations/49.jpeg",
+			"alt": "Slide 49",
+			"group": "Additional slides"
+		},
+		{
+			"src": "powerpoint-presentations/50.jpeg",
+			"alt": "Slide 50",
+			"group": "Additional slides"
+		},
+		{
+			"src": "powerpoint-presentations/51.jpeg",
+			"alt": "Slide 51",
+			"group": "Additional slides"
+		},
+		{
+			"src": "powerpoint-presentations/52.jpeg",
+			"alt": "Slide 52",
+			"group": "Additional slides"
+		},
+		{
+			"src": "powerpoint-presentations/53.jpeg",
+			"alt": "Slide 53",
+			"group": "Additional slides"
+		},
+		{
+			"src": "powerpoint-presentations/54.jpeg",
+			"alt": "Slide 54",
+			"group": "Additional slides"
+		},
+		{
+			"src": "powerpoint-presentations/55.jpeg",
+			"alt": "Slide 55",
+			"group": "Additional slides"
+		},
+		{
+			"src": "powerpoint-presentations/56.jpeg",
+			"alt": "Slide 56",
+			"group": "Additional slides"
+		},
+		{
+			"src": "powerpoint-presentations/57.jpeg",
+			"alt": "Slide 57",
+			"group": "Additional slides"
+		},
+		{
+			"src": "powerpoint-presentations/58.jpeg",
+			"alt": "Slide 58",
+			"group": "Additional slides"
+		},
+		{
+			"src": "powerpoint-presentations/59.jpeg",
+			"alt": "Slide 59",
+			"group": "Additional slides"
+		},
+		{
+			"src": "powerpoint-presentations/60.jpeg",
+			"alt": "Slide 60",
+			"group": "Additional slides"
+		},
+		{
+			"src": "powerpoint-presentations/61.jpeg",
+			"alt": "Slide 61",
+			"group": "Additional slides"
+		},
+		{
+			"src": "powerpoint-presentations/62.jpeg",
+			"alt": "Slide 62",
+			"group": "Additional slides"
+		},
+		{
+			"src": "powerpoint-presentations/63.jpeg",
+			"alt": "Slide 63",
+			"group": "Additional slides"
+		}
+	]
+}

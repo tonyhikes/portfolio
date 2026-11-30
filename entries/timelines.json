@@ -1,0 +1,32 @@
+{
+	"id": "timelines",
+	"title": "Timelines",
+	"type": "infographic",
+	"client": "Kepro",
+	"collection": "Kepro · Proposal",
+	"hat": "Projects",
+	"summary": "Milestone storytelling for dependencies, pacing, and ownership across complex submissions.",
+	"tags": [],
+	"sites": [
+		"personal"
+	],
+	"order": 350,
+	"media": [
+		{
+			"src": "timelines/01.jpg",
+			"alt": "Timeline 01"
+		},
+		{
+			"src": "timelines/02.jpg",
+			"alt": "Timeline 02"
+		},
+		{
+			"src": "timelines/03.jpg",
+			"alt": "Timeline 03"
+		},
+		{
+			"src": "timelines/04.jpg",
+			"alt": "Timeline 04"
+		}
+	]
+}

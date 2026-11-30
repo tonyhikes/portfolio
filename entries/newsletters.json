@@ -1,0 +1,28 @@
+{
+	"id": "newsletters",
+	"title": "Newsletters",
+	"type": "print",
+	"client": "Kepro",
+	"collection": "Kepro · Marketing",
+	"hat": "Marketing",
+	"summary": "Repeatable update formats built for cadence, consistency, and fewer last-minute fixes.",
+	"tags": [],
+	"sites": [
+		"personal"
+	],
+	"order": 260,
+	"media": [
+		{
+			"src": "newsletters/01.jpg",
+			"alt": "Newsletter 01"
+		},
+		{
+			"src": "newsletters/02.jpg",
+			"alt": "Newsletter 02"
+		},
+		{
+			"src": "newsletters/03.jpg",
+			"alt": "Newsletter 03"
+		}
+	]
+}

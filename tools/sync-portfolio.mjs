@@ -39,14 +39,17 @@ import { fileURLToPath } from "node:url";
 export const SITES = ["personal", "solid"];
 export const TYPES = [
 	"case-study",
-	"website",
-	"video",
-	"newsletter",
-	"blog-post",
-	"social",
-	"design",
-	"presentation",
+	"proposal",
+	"infographic",
 	"report",
+	"print",
+	"presentation",
+	"campaign",
+	"video",
+	"packaging",
+	"web",
+	"writing",
+	"social",
 	"other",
 ];
 
@@ -73,7 +76,7 @@ export function validateEntry(entry, fileId, mediaDir) {
 	if (entry.url !== undefined) need(isString(entry.url) && isUrl(entry.url), `"url" must start with http`);
 	if (entry.year !== undefined) need(Number.isInteger(entry.year), `"year" must be a whole number like 2024`);
 	if (entry.tags !== undefined) need(Array.isArray(entry.tags) && entry.tags.every(isString), `"tags" must be a list of words`);
-	for (const key of ["client", "role", "summary"]) {
+	for (const key of ["client", "collection", "hat", "role", "summary"]) {
 		if (entry[key] !== undefined) need(isString(entry[key]), `"${key}" must be text`);
 	}
 
@@ -82,6 +85,7 @@ export function validateEntry(entry, fileId, mediaDir) {
 		for (const [i, m] of (Array.isArray(entry.media) ? entry.media : []).entries()) {
 			need(isString(m?.src), `media ${i + 1} needs a "src"`);
 			need(isString(m?.alt), `media ${i + 1} needs "alt" text describing it`);
+			if (m?.group !== undefined) need(isString(m.group), `media ${i + 1}: "group" must be text`);
 			if (isString(m?.src) && !isUrl(m.src) && mediaDir) {
 				need(existsSync(join(mediaDir, m.src)), `media ${i + 1}: media/${m.src} doesn't exist`);
 			}

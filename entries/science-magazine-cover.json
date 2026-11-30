@@ -1,0 +1,19 @@
+{
+	"id": "science-magazine-cover",
+	"title": "Science Magazine cover",
+	"type": "print",
+	"client": "AAAS · Science Magazine",
+	"collection": "Science Magazine · Publishing",
+	"hat": "Design",
+	"tags": [],
+	"sites": [
+		"personal"
+	],
+	"order": 410,
+	"media": [
+		{
+			"src": "publishing-operations/1.jpg",
+			"alt": "Science Magazine cover"
+		}
+	]
+}

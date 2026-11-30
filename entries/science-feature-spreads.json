@@ -1,0 +1,23 @@
+{
+	"id": "science-feature-spreads",
+	"title": "Feature and editorial spreads",
+	"type": "print",
+	"client": "AAAS · Science Magazine",
+	"collection": "Science Magazine · Publishing",
+	"hat": "Design",
+	"tags": [],
+	"sites": [
+		"personal"
+	],
+	"order": 420,
+	"media": [
+		{
+			"src": "publishing-operations/3.jpg",
+			"alt": "Science Magazine feature spread"
+		},
+		{
+			"src": "publishing-operations/4.jpg",
+			"alt": "Science Magazine editorial spread"
+		}
+	]
+}

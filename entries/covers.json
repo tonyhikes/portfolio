@@ -1,0 +1,32 @@
+{
+	"id": "covers",
+	"title": "Covers",
+	"type": "proposal",
+	"client": "Kepro",
+	"collection": "Kepro · Proposal",
+	"hat": "Design",
+	"summary": "Front-door presentation systems that set tone and trust before the first paragraph.",
+	"tags": [],
+	"sites": [
+		"personal"
+	],
+	"order": 280,
+	"media": [
+		{
+			"src": "covers/01.jpg",
+			"alt": "Cover 01"
+		},
+		{
+			"src": "covers/02.jpg",
+			"alt": "Cover 02"
+		},
+		{
+			"src": "covers/03.jpg",
+			"alt": "Cover 03"
+		},
+		{
+			"src": "covers/04.jpg",
+			"alt": "Cover 04"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"id": "science-magazine-app",
+	"title": "Magazine app management",
+	"type": "web",
+	"client": "AAAS · Science Magazine",
+	"collection": "Science Magazine · Publishing",
+	"hat": "Product",
+	"tags": [],
+	"sites": [
+		"personal"
+	],
+	"order": 440,
+	"media": [
+		{
+			"src": "publishing-operations/6.jpg",
+			"alt": "Magazine app management"
+		}
+	]
+}

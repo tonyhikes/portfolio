@@ -1,0 +1,24 @@
+{
+	"id": "maps",
+	"title": "Maps",
+	"type": "infographic",
+	"client": "Kepro",
+	"collection": "Kepro · Proposal",
+	"hat": "Design",
+	"summary": "Location context and service-area visuals designed for fast orientation.",
+	"tags": [],
+	"sites": [
+		"personal"
+	],
+	"order": 370,
+	"media": [
+		{
+			"src": "maps/01.jpg",
+			"alt": "Map 01"
+		},
+		{
+			"src": "maps/02.jpg",
+			"alt": "Map 02"
+		}
+	]
+}

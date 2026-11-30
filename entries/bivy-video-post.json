@@ -1,7 +1,8 @@
 {
 	"id": "bivy-video-post",
 	"title": "Video post",
-	"type": "social",
+	"type": "video",
+	"collection": "Bivy · ACR Electronics",
 	"url": "https://www.instagram.com/reel/DFstRNmvY7p/?utm_source=ig_web_button_share_sheet&stkn=MzRlODBiNWFlZA==",
 	"tags": [],
 	"sites": [

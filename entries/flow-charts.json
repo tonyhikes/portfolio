@@ -1,0 +1,36 @@
+{
+	"id": "flow-charts",
+	"title": "Flow Charts",
+	"type": "infographic",
+	"client": "Kepro",
+	"collection": "Kepro · Proposal",
+	"hat": "Design",
+	"summary": "Decision and process maps built for readers who need clarity on the first pass.",
+	"tags": [],
+	"sites": [
+		"personal"
+	],
+	"order": 340,
+	"media": [
+		{
+			"src": "flow-charts/01.jpg",
+			"alt": "Flow chart 01"
+		},
+		{
+			"src": "flow-charts/02.jpg",
+			"alt": "Flow chart 02"
+		},
+		{
+			"src": "flow-charts/03.jpg",
+			"alt": "Flow chart 03"
+		},
+		{
+			"src": "flow-charts/04.jpg",
+			"alt": "Flow chart 04"
+		},
+		{
+			"src": "flow-charts/05.jpg",
+			"alt": "Flow chart 05"
+		}
+	]
+}

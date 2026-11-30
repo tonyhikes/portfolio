@@ -1,0 +1,206 @@
+{
+	"id": "annual-reports",
+	"title": "Annual Reports",
+	"type": "report",
+	"client": "Kepro",
+	"collection": "Kepro · Marketing",
+	"hat": "Marketing",
+	"summary": "Healthcare report systems built around covers, chapter pacing, charts, and long-form readability.",
+	"tags": [],
+	"sites": [
+		"personal"
+	],
+	"order": 210,
+	"media": [
+		{
+			"src": "annual-reports/01.jpg",
+			"alt": "Report page 01",
+			"group": "MassHealth Reports"
+		},
+		{
+			"src": "annual-reports/02.jpg",
+			"alt": "Report page 02",
+			"group": "MassHealth Reports"
+		},
+		{
+			"src": "annual-reports/03.jpg",
+			"alt": "Report page 03",
+			"group": "MassHealth Reports"
+		},
+		{
+			"src": "annual-reports/04.jpg",
+			"alt": "Report page 04",
+			"group": "MassHealth Reports"
+		},
+		{
+			"src": "annual-reports/05.jpg",
+			"alt": "Report page 05",
+			"group": "MassHealth Reports"
+		},
+		{
+			"src": "annual-reports/06.jpg",
+			"alt": "Report page 06",
+			"group": "MassHealth Reports"
+		},
+		{
+			"src": "annual-reports/07.jpg",
+			"alt": "Report page 07",
+			"group": "MassHealth Reports"
+		},
+		{
+			"src": "annual-reports/08.jpg",
+			"alt": "Report page 08",
+			"group": "MassHealth Reports"
+		},
+		{
+			"src": "annual-reports/09.jpg",
+			"alt": "Report page 09",
+			"group": "MassHealth Reports"
+		},
+		{
+			"src": "annual-reports/10.jpg",
+			"alt": "Report page 10",
+			"group": "MassHealth Reports"
+		},
+		{
+			"src": "annual-reports/11.jpg",
+			"alt": "Report page 11",
+			"group": "MassHealth Reports"
+		},
+		{
+			"src": "annual-reports/12.jpg",
+			"alt": "Report page 12",
+			"group": "MassHealth Reports"
+		},
+		{
+			"src": "annual-reports/13.jpg",
+			"alt": "Report page 13",
+			"group": "MassHealth Reports"
+		},
+		{
+			"src": "annual-reports/14.jpg",
+			"alt": "Report page 14",
+			"group": "MassHealth Reports"
+		},
+		{
+			"src": "annual-reports/15.jpg",
+			"alt": "Report page 15",
+			"group": "MassHealth Reports"
+		},
+		{
+			"src": "annual-reports/16.jpg",
+			"alt": "Report page 16",
+			"group": "MassHealth Reports"
+		},
+		{
+			"src": "annual-reports/17.jpg",
+			"alt": "Report page 17",
+			"group": "Oregon Health Plan"
+		},
+		{
+			"src": "annual-reports/18.jpg",
+			"alt": "Report page 18",
+			"group": "Oregon Health Plan"
+		},
+		{
+			"src": "annual-reports/19.jpg",
+			"alt": "Report page 19",
+			"group": "Oregon Health Plan"
+		},
+		{
+			"src": "annual-reports/20.jpg",
+			"alt": "Report page 20",
+			"group": "Oregon Health Plan"
+		},
+		{
+			"src": "annual-reports/21.jpg",
+			"alt": "Report page 21",
+			"group": "Oregon Health Plan"
+		},
+		{
+			"src": "annual-reports/22.jpg",
+			"alt": "Report page 22",
+			"group": "Oregon Health Plan"
+		},
+		{
+			"src": "annual-reports/23.jpg",
+			"alt": "Report page 23",
+			"group": "Oregon Health Plan"
+		},
+		{
+			"src": "annual-reports/24.jpg",
+			"alt": "Report page 24",
+			"group": "Oregon Health Plan"
+		},
+		{
+			"src": "annual-reports/25.jpg",
+			"alt": "Report page 25",
+			"group": "Oregon Health Plan"
+		},
+		{
+			"src": "annual-reports/26.jpg",
+			"alt": "Report page 26",
+			"group": "Oregon Health Plan"
+		},
+		{
+			"src": "annual-reports/27.jpg",
+			"alt": "Report page 27",
+			"group": "Oregon Health Plan"
+		},
+		{
+			"src": "annual-reports/28.jpg",
+			"alt": "Report page 28",
+			"group": "Oregon Health Plan"
+		},
+		{
+			"src": "annual-reports/29.jpg",
+			"alt": "Report page 29",
+			"group": "Oregon Health Plan"
+		},
+		{
+			"src": "annual-reports/30.jpg",
+			"alt": "Report page 30",
+			"group": "Oregon Health Plan"
+		},
+		{
+			"src": "annual-reports/31.jpg",
+			"alt": "Report page 31",
+			"group": "Oregon Health Plan"
+		},
+		{
+			"src": "annual-reports/32.jpg",
+			"alt": "Report page 32",
+			"group": "Oregon Health Plan"
+		},
+		{
+			"src": "annual-reports/33.jpg",
+			"alt": "Report page 33",
+			"group": "Oregon Health Plan"
+		},
+		{
+			"src": "annual-reports/34.jpg",
+			"alt": "Report page 34",
+			"group": "Oregon Health Plan"
+		},
+		{
+			"src": "annual-reports/35.jpg",
+			"alt": "Report page 35",
+			"group": "Oregon Health Plan"
+		},
+		{
+			"src": "annual-reports/36.jpg",
+			"alt": "Report page 36",
+			"group": "Oregon Health Plan"
+		},
+		{
+			"src": "annual-reports/37.jpg",
+			"alt": "Report page 37",
+			"group": "Oregon Health Plan"
+		},
+		{
+			"src": "annual-reports/38.jpg",
+			"alt": "Report page 38",
+			"group": "Oregon Health Plan"
+		}
+	]
+}

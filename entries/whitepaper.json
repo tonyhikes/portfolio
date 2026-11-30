@@ -1,0 +1,48 @@
+{
+	"id": "whitepaper",
+	"title": "Whitepaper",
+	"type": "report",
+	"client": "Kepro",
+	"collection": "Kepro · Marketing",
+	"hat": "Marketing",
+	"summary": "Long-form information design and content hierarchy for dense subject matter.",
+	"tags": [],
+	"sites": [
+		"personal"
+	],
+	"order": 220,
+	"media": [
+		{
+			"src": "whitepaper/01.jpg",
+			"alt": "Page 01"
+		},
+		{
+			"src": "whitepaper/02.jpg",
+			"alt": "Page 02"
+		},
+		{
+			"src": "whitepaper/03.jpg",
+			"alt": "Page 03"
+		},
+		{
+			"src": "whitepaper/04.jpg",
+			"alt": "Page 04"
+		},
+		{
+			"src": "whitepaper/05.jpg",
+			"alt": "Page 05"
+		},
+		{
+			"src": "whitepaper/06.jpg",
+			"alt": "Page 06"
+		},
+		{
+			"src": "whitepaper/07.jpg",
+			"alt": "Page 07"
+		},
+		{
+			"src": "whitepaper/08.jpg",
+			"alt": "Page 08"
+		}
+	]
+}

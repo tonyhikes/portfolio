@@ -1,8 +1,9 @@
 {
 	"id": "alz-amateurs-how-its-made",
 	"title": "Website: Alzheimer's for Amateurs, how it's made",
-	"type": "website",
+	"type": "web",
 	"client": "Alzheimer's for Amateurs",
+	"collection": "Projects",
 	"url": "https://alzamateurs.com/how-its-made/",
 	"role": "Designed and built, with Claude Code, the AI research system behind the newsletter, plus the editorial tool I publish it from.",
 	"tags": [],
