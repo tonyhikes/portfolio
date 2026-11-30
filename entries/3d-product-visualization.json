@@ -9,5 +9,11 @@
 	"sites": [
 		"personal"
 	],
-	"order": 130
+	"order": 130,
+	"media": [
+		{
+			"src": "https://i.ytimg.com/vi/ynfIxBByr5o/hqdefault.jpg",
+			"alt": "Thumbnail for the YouTube video “3D product visualization”"
+		}
+	]
 }

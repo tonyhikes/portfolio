@@ -9,5 +9,11 @@
 	"sites": [
 		"personal"
 	],
-	"order": 90
+	"order": 90,
+	"media": [
+		{
+			"src": "https://i.ytimg.com/vi/s-rOd9A_b70/hqdefault.jpg",
+			"alt": "Thumbnail for the YouTube video “User interview success story”"
+		}
+	]
 }

@@ -9,5 +9,11 @@
 	"sites": [
 		"personal"
 	],
-	"order": 110
+	"order": 110,
+	"media": [
+		{
+			"src": "https://i.ytimg.com/vi/TJ4bDq5koCA/hqdefault.jpg",
+			"alt": "Thumbnail for the YouTube video “Tutorial”"
+		}
+	]
 }

@@ -9,5 +9,11 @@
 	"sites": [
 		"personal"
 	],
-	"order": 80
+	"order": 80,
+	"media": [
+		{
+			"src": "https://i.ytimg.com/vi/t1SF230evEE/hqdefault.jpg",
+			"alt": "Thumbnail for the YouTube video “Founder story video campaign”"
+		}
+	]
 }

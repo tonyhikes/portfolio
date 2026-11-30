@@ -9,5 +9,11 @@
 	"sites": [
 		"personal"
 	],
-	"order": 120
+	"order": 120,
+	"media": [
+		{
+			"src": "https://i.ytimg.com/vi/SFT6xyyUnPo/hqdefault.jpg",
+			"alt": "Thumbnail for the YouTube video “Low-budget product explainer”"
+		}
+	]
 }

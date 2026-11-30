@@ -9,5 +9,11 @@
 	"sites": [
 		"personal"
 	],
-	"order": 100
+	"order": 100,
+	"media": [
+		{
+			"src": "https://i.ytimg.com/vi/soiWN_O5cGE/hqdefault.jpg",
+			"alt": "Thumbnail for the YouTube video “Social media short”"
+		}
+	]
 }
