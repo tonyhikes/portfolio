@@ -16,7 +16,7 @@ Tony's shared portfolio "database": one file per piece of work, feeding both ant
 
 ## Where work stopped
 
-First version is done.
+First version is done. Added website pictures (desktop, tablet, phone) so the sites show a still copy instead of a live iframe; see "Website pictures" in `README.md`. The tool and first captures are on branch `claude/project-thread-7bonld` (captures taken on Tony's Mac), not yet on `main`.
 
 ## Next steps
 
@@ -31,4 +31,5 @@ First version is done.
 
 ## Watch out for
 
+- Website pictures go stale when a site changes. Retake them with `tools/capture-sites.mjs` (README, "Website pictures"). It needs a computer with internet; Claude's cloud sandbox can't reach those sites.
 - Sites keep a committed copy of what they last pulled (`src/data/portfolio.json`), so a build never breaks if GitHub is unreachable. It may be a step behind until the next build.
