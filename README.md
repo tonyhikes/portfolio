@@ -49,9 +49,35 @@ Or just ask Claude: "add this to my portfolio, show it on both sites."
 | `role` | no | One or two sentences on what you did. |
 | `summary` | no | A short description of the piece. |
 | `tags` | no | Words for filtering later, like `["launch", "outdoor"]`. |
-| `media` | no | Images or video: `[{ "src": "bivy/cover.jpg", "alt": "What it shows" }]`. `src` is a path inside `media/`, or a full URL for files hosted elsewhere (like Cloudflare R2). Add `"group": "MassHealth Reports"` to sort a big set into labelled runs. The first image is the thumbnail. |
+| `media` | no | Images or video: `[{ "src": "bivy/cover.jpg", "alt": "What it shows" }]`. `src` is a path inside `media/`, or a full URL for files hosted elsewhere (like Cloudflare R2). Add `"group": "MassHealth Reports"` to sort a big set into labelled runs. The first image is the thumbnail. Items with `"kind": "capture"` are website pictures made by the capture tool (see below). |
 | `caseStudy` | no | The full story: `situation`, `did` (a list), `result`, and an optional `stat` (`value` and `label`). |
 | `overrides` | no | Per-site wording. Anything under `overrides.solid` replaces the shared field on tonyissolid.com only, and the same for `personal`. Site-only fields go here too (Solid's `area` and `areaHref`). |
+
+## Website pictures (captures)
+
+When an entry links to a website, the portfolio doesn't show the live site (it would bring cookie banners, chat bubbles and clickable links with it). It shows a **still, full-page picture** of the site instead, at three sizes: desktop, tablet and phone. Visitors can scroll the picture, but nothing in it can be clicked.
+
+The pictures are made by `tools/capture-sites.mjs`. It visits each `web` or `writing` entry's `url` (YouTube and Instagram links are skipped, they play in their own players), blocks pop-up and chat services, scrolls so lazy images load, and saves:
+
+- `media/captures/<id>.jpg` (desktop, 1280 wide)
+- `media/captures/<id>-tablet.jpg` (820 wide)
+- `media/captures/<id>-mobile.jpg` (390 wide, sharp on phones)
+
+It also adds them to the entry's `media`, first in the list, as `{ "kind": "capture", "device": "desktop" | "tablet" | "mobile" }`, so the desktop picture doubles as the thumbnail. Don't edit those three items by hand; rerun the tool.
+
+**Retake the pictures** whenever a site changes or you add a new site entry. It needs a computer with internet (it can't run in Claude's cloud sandbox):
+
+```
+npm install --no-save playwright
+npx playwright install chromium
+node tools/capture-sites.mjs              # every website entry
+node tools/capture-sites.mjs <id> <id>    # just these
+npm run check
+```
+
+Then look at the new pictures in `media/captures/`. If one still shows a pop-up, add the service's name to `BLOCK` (or a CSS selector to `HIDE_CSS`) at the top of the tool and run it again for that id. Commit and push.
+
+Easiest way: ask Claude to "retake the portfolio site pictures on my Mac". It runs these steps there for you.
 
 ## Check your entries
 
