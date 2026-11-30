@@ -77,7 +77,7 @@ npm run check
 
 Then look at the new pictures in `media/captures/`. If one still shows a pop-up, add the service's name to `BLOCK` (or a CSS selector to `HIDE_CSS`) at the top of the tool and run it again for that id. Commit and push.
 
-What to look for in each picture: no cookie banner, chat bubble, accessibility button or sign-up pop-up, and no blank blocks where images or cards should be. Pages longer than the limit (7,000 px desktop, 9,000 px tablet and phone) are cut off at the bottom on purpose.
+What to look for in each picture: no cookie banner, chat bubble, accessibility button or sign-up pop-up, and no blank blocks where images or cards should be. Whole pages are kept, up to 20,000 px (the Alzheimer's for Amateurs newsletter is about 16,900 px at phone size). A picture is at most 16,000 real pixels tall, so a long page at phone size is taken at a lower sharpness rather than cut off. If a page is longer than 20,000 px, the tool prints a warning and that picture is cut off at the bottom.
 
 Already handled in the tool, so you don't have to rediscover them:
 
