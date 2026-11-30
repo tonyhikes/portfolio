@@ -47,12 +47,16 @@ const HIDE_CSS = `
 	iframe[src*="chat" i], iframe[title*="chat" i] { display: none !important; visibility: hidden !important; }
 	html, body { overflow: visible !important; }
 `;
-// Each size: window width and height, pixel density, and how much of the
-// page to keep (in CSS px) so very long pages don't make huge files.
+// Each size: window width and height, and pixel density. Whole pages are
+// kept, up to MAX (CSS px). A picture can't be taller than LIMIT real
+// pixels, so a long page at phone size is taken at a lower density instead
+// of being cut off.
+const MAX = 16000;
+const LIMIT = 16000;
 const DEVICES = [
-	{ device: "desktop", suffix: "", width: 1280, height: 800, scale: 1, max: 7000, mobile: false },
-	{ device: "tablet", suffix: "-tablet", width: 820, height: 1180, scale: 1, max: 9000, mobile: true },
-	{ device: "mobile", suffix: "-mobile", width: 390, height: 844, scale: 2, max: 9000, mobile: true },
+	{ device: "desktop", suffix: "", width: 1280, height: 800, scale: 1, mobile: false },
+	{ device: "tablet", suffix: "-tablet", width: 820, height: 1180, scale: 1, mobile: true },
+	{ device: "mobile", suffix: "-mobile", width: 390, height: 844, scale: 2, mobile: true },
 ];
 const DESKTOP_UA =
 	"Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36";
@@ -87,55 +91,69 @@ async function main() {
 		const host = new URL(entry.url).hostname.replace(/^www\./, "");
 		const shots = [];
 		for (const d of DEVICES) {
-			const context = await browser.newContext({
-				viewport: { width: d.width, height: d.height },
-				deviceScaleFactor: d.scale,
-				isMobile: d.mobile,
-				hasTouch: d.mobile,
-				reducedMotion: "reduce",
-				userAgent: d.device === "mobile" ? MOBILE_UA : d.device === "tablet" ? TABLET_UA : DESKTOP_UA,
-			});
-			await context.route("**/*", (route) => {
-				const u = route.request().url().toLowerCase();
-				return BLOCK.some((b) => u.includes(b)) ? route.abort() : route.continue();
-			});
-			const page = await context.newPage();
-			try {
-				await page.goto(entry.url, { waitUntil: "networkidle", timeout: 45000 }).catch(() => {});
-				await page.addStyleTag({ content: HIDE_CSS });
-				// Scroll down and back so lazy images load.
-				await page.evaluate(async (max) => {
-					const step = 500;
-					for (let y = 0; y < Math.min(document.body.scrollHeight, max); y += step) {
-						window.scrollTo(0, y);
-						await new Promise((r) => setTimeout(r, 150));
-					}
-					window.scrollTo(0, 0);
-				}, d.max);
-				await page.waitForTimeout(800);
-				const pageHeight = () => page.evaluate(() => document.documentElement.scrollHeight);
-				// Make the window as tall as the page before the picture. A plain
-				// full-page shot can leave parts of long pages unpainted (blank
-				// grey blocks on the Bivy blog at phone size).
-				await page.setViewportSize({ width: d.width, height: Math.min(await pageHeight(), d.max) });
-				await page.waitForTimeout(1500);
-				const height = Math.min(await pageHeight(), d.max);
-				const rel = `captures/${entry.id}${d.suffix}.jpg`;
-				await page.screenshot({
-					path: join(root, "media", rel),
-					type: "jpeg",
-					quality: 70,
-					clip: { x: 0, y: 0, width: d.width, height },
-					fullPage: true,
+			let scale = d.scale;
+			for (let attempt = 0; attempt < 2; attempt++) {
+				const context = await browser.newContext({
+					viewport: { width: d.width, height: d.height },
+					deviceScaleFactor: scale,
+					isMobile: d.mobile,
+					hasTouch: d.mobile,
+					reducedMotion: "reduce",
+					userAgent: d.device === "mobile" ? MOBILE_UA : d.device === "tablet" ? TABLET_UA : DESKTOP_UA,
 				});
-				const label = d.device === "desktop" ? "" : ` on a ${d.device === "mobile" ? "phone" : "tablet"}`;
-				shots.push({ src: rel, alt: `Full-page picture of ${host}${label}`, kind: "capture", device: d.device });
-				console.log(`✓ ${entry.id} ${d.device} (${height}px)`);
-			} catch (err) {
-				failed++;
-				console.error(`✗ ${entry.id} ${d.device}: ${err.message}`);
-			} finally {
-				await context.close();
+				await context.route("**/*", (route) => {
+					const u = route.request().url().toLowerCase();
+					return BLOCK.some((b) => u.includes(b)) ? route.abort() : route.continue();
+				});
+				const page = await context.newPage();
+				try {
+					await page.goto(entry.url, { waitUntil: "networkidle", timeout: 45000 }).catch(() => {});
+					await page.addStyleTag({ content: HIDE_CSS });
+					// Scroll down and back so lazy images load.
+					await page.evaluate(async (max) => {
+						const step = 500;
+						for (let y = 0; y < Math.min(document.body.scrollHeight, max); y += step) {
+							window.scrollTo(0, y);
+							await new Promise((r) => setTimeout(r, 150));
+						}
+						window.scrollTo(0, 0);
+					}, MAX);
+					await page.waitForTimeout(800);
+					const pageHeight = () => page.evaluate(() => document.documentElement.scrollHeight);
+					// Make the window as tall as the page before the picture. A plain
+					// full-page shot can leave parts of long pages unpainted (blank
+					// grey blocks on the Bivy blog at phone size).
+					const full = Math.min(await pageHeight(), MAX);
+					// Too tall for this density: start again at a lower one.
+					if (full * scale > LIMIT && attempt === 0) {
+						scale = Math.max(1, Math.floor((LIMIT / full) * 10) / 10);
+						continue;
+					}
+					await page.setViewportSize({ width: d.width, height: full });
+					await page.waitForTimeout(1500);
+					const height = Math.min(await pageHeight(), MAX);
+					if (await page.evaluate((m) => document.documentElement.scrollHeight > m, MAX)) {
+						console.warn(`! ${entry.id} ${d.device}: page is longer than ${MAX}px, the bottom is cut off`);
+					}
+					const rel = `captures/${entry.id}${d.suffix}.jpg`;
+					await page.screenshot({
+						path: join(root, "media", rel),
+						type: "jpeg",
+						quality: 70,
+						clip: { x: 0, y: 0, width: d.width, height },
+						fullPage: true,
+					});
+					const label = d.device === "desktop" ? "" : ` on a ${d.device === "mobile" ? "phone" : "tablet"}`;
+					shots.push({ src: rel, alt: `Full-page picture of ${host}${label}`, kind: "capture", device: d.device });
+					console.log(`✓ ${entry.id} ${d.device} (${height}px at ${scale}x)`);
+					break;
+				} catch (err) {
+					failed++;
+					console.error(`✗ ${entry.id} ${d.device}: ${err.message}`);
+					break;
+				} finally {
+					await context.close();
+				}
 			}
 		}
 		if (shots.length) {
