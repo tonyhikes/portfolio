@@ -1,0 +1,30 @@
+{
+	"id": "subscription-commerce",
+	"title": "Kept on after the job ended to build subscription commerce",
+	"type": "case-study",
+	"client": "ACR Electronics · Bivy Stick",
+	"tags": [],
+	"sites": [
+		"solid"
+	],
+	"order": 20,
+	"caseStudy": {
+		"situation": "When my full-time role ended, ACR leadership asked me to stay on and turn a buy-then-activate product into a subscription.",
+		"did": [
+			"Wrote the product requirements for a subscription bundle on WooCommerce",
+			"Proved feasibility with engineering",
+			"Documented the whole customer experience: activation, billing, onboarding, FAQs and tutorials"
+		],
+		"result": "A working subscription model, and a client who kept me past the job.",
+		"stat": {
+			"value": "Retained",
+			"label": "as a consultant after the role ended"
+		}
+	},
+	"overrides": {
+		"solid": {
+			"area": "Website, ecommerce & email",
+			"areaHref": "/services#websites"
+		}
+	}
+}

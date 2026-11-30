@@ -1,0 +1,30 @@
+{
+	"id": "launching-bivy",
+	"title": "A rebrand, a new launch, and sales back on plan in three months",
+	"type": "case-study",
+	"client": "ACR Electronics · Bivy satellite communicators",
+	"tags": [],
+	"sites": [
+		"solid"
+	],
+	"order": 10,
+	"caseStudy": {
+		"situation": "An outdoor safety brand was heading into a rebrand and a new satellite communicator launch. The story lived in too many heads, and agency spend was rising while sales slipped.",
+		"did": [
+			"Built the positioning, feature stories and messaging for both consumers and B2B buyers",
+			"Ran the launch across engineering, sales, support and customer communications",
+			"Measured every agency dollar against sales and moved what underperformed in-house"
+		],
+		"result": "Sales back to plan within three months, with agency spend down 30–40% and a 4.5+ return on ad spend.",
+		"stat": {
+			"value": "4.5+",
+			"label": "ROAS at 30–40% lower agency spend"
+		}
+	},
+	"overrides": {
+		"solid": {
+			"area": "Outdoor product marketing",
+			"areaHref": "/services#product-marketing"
+		}
+	}
+}

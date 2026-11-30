@@ -1,0 +1,30 @@
+{
+	"id": "science-production",
+	"title": "Ten years of weekly deadlines, and $50K a year saved",
+	"type": "case-study",
+	"client": "AAAS · Science Magazine",
+	"tags": [],
+	"sites": [
+		"solid"
+	],
+	"order": 40,
+	"caseStudy": {
+		"situation": "Science publishes every week, in print and digital, for 40,000 app users and 129,000+ print subscribers. Late isn't an option.",
+		"did": [
+			"Produced the digital editions every week for a decade",
+			"Built the scheduling system that ended publication delays",
+			"Tuned vendors and workflows across four time zones"
+		],
+		"result": "About $50K a year saved in print costs and 8% lower production costs, with no missed issues.",
+		"stat": {
+			"value": "~$50K",
+			"label": "saved every year in print costs"
+		}
+	},
+	"overrides": {
+		"solid": {
+			"area": "Proposals & operations",
+			"areaHref": "/services#proposals"
+		}
+	}
+}

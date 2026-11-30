@@ -1,0 +1,40 @@
+# Checks every entry, and after a change lands on main asks Vercel to
+# rebuild both sites so it shows up. The rebuild step needs two repository
+# secrets (Settings > Secrets and variables > Actions):
+#   VERCEL_DEPLOY_HOOK_PERSONAL  deploy hook URL for anthonyrosen.com
+#   VERCEL_DEPLOY_HOOK_SOLID     deploy hook URL for tonyissolid.com
+# Until they're added, the rebuild step is skipped and nothing fails.
+name: Check and rebuild
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm run check
+
+  rebuild-sites:
+    needs: check
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Rebuild anthonyrosen.com
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK_PERSONAL }}
+        run: |
+          if [ -z "$HOOK" ]; then echo "No deploy hook set for anthonyrosen.com, skipping."; exit 0; fi
+          curl -fsS -X POST "$HOOK" > /dev/null && echo "Rebuild started."
+      - name: Rebuild tonyissolid.com
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK_SOLID }}
+        run: |
+          if [ -z "$HOOK" ]; then echo "No deploy hook set for tonyissolid.com, skipping."; exit 0; fi
+          curl -fsS -X POST "$HOOK" > /dev/null && echo "Rebuild started."

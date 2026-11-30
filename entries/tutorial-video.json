@@ -1,0 +1,12 @@
+{
+	"id": "tutorial-video",
+	"title": "Video: Tutorial",
+	"type": "video",
+	"url": "https://www.youtube.com/watch?v=TJ4bDq5koCA",
+	"role": "Wrote the script, edited, built the animations, and hired the voice artist.",
+	"tags": [],
+	"sites": [
+		"personal"
+	],
+	"order": 110
+}

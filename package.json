@@ -1,0 +1,12 @@
+{
+	"name": "portfolio",
+	"private": true,
+	"type": "module",
+	"description": "Tony Rosen's shared portfolio: one entry per piece of work, read by anthonyrosen.com and tonyissolid.com.",
+	"scripts": {
+		"check": "node tools/sync-portfolio.mjs --check"
+	},
+	"engines": {
+		"node": ">=18"
+	}
+}

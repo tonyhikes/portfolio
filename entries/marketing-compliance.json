@@ -1,0 +1,30 @@
+{
+	"id": "marketing-compliance",
+	"title": "Proposals and marketing that survived compliance, on schedule",
+	"type": "case-study",
+	"client": "Kepro · State Medicaid programs",
+	"tags": [],
+	"sites": [
+		"solid"
+	],
+	"order": 30,
+	"caseStudy": {
+		"situation": "State Medicaid programs needed a steady stream of proposals and materials that could get through strict review, localization and approval cycles.",
+		"did": [
+			"Supported 30+ proposals with design, writing and production",
+			"Built a 38-asset annual report system, whitepapers and campaign collateral",
+			"Created templates and a content library that shortened review cycles, across 25 languages and 88 countries"
+		],
+		"result": "Regulated content shipped on schedule, every time, for two years.",
+		"stat": {
+			"value": "30+",
+			"label": "proposals through compliance review"
+		}
+	},
+	"overrides": {
+		"solid": {
+			"area": "Proposals & operations",
+			"areaHref": "/services#proposals"
+		}
+	}
+}
