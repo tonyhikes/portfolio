@@ -51,7 +51,7 @@ Or just ask Claude: "add this to my portfolio, show it on both sites."
 | `tags` | no | Words for filtering later, like `["launch", "outdoor"]`. |
 | `media` | no | Images or video: `[{ "src": "bivy/cover.jpg", "alt": "What it shows" }]`. `src` is a path inside `media/`, or a full URL for files hosted elsewhere (like Cloudflare R2). Add `"group": "MassHealth Reports"` to sort a big set into labelled runs. The first image is the thumbnail. Items with `"kind": "capture"` are website pictures made by the capture tool (see below). |
 | `caseStudy` | no | The full story: `situation`, `did` (a list), `result`, and an optional `stat` (`value` and `label`). |
-| `overrides` | no | Per-site wording. Anything under `overrides.solid` replaces the shared field on tonyissolid.com only, and the same for `personal`. Site-only fields go here too (Solid's `area` and `areaHref`). |
+| `overrides` | no | Per-site wording. Anything under `overrides.solid` replaces the shared field on tonyissolid.com only, and the same for `personal`. Site-only fields go here too: Solid's `area` and `areaHref`, and on a case study `work`, a list of entry ids that prove it (they show on that case study's page on tonyissolid.com, and need `solid` in their own `sites`). |
 
 ## Website pictures (captures)
 

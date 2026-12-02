@@ -24,7 +24,12 @@
 	"overrides": {
 		"solid": {
 			"area": "Website, ecommerce & email",
-			"areaHref": "/services#websites"
+			"areaHref": "/services#websites",
+			"work": [
+				"bivy-marketing-site",
+				"tutorial-video",
+				"bivy-smartphone-blog-post"
+			]
 		}
 	}
 }

@@ -1,6 +1,6 @@
 # Handoff
 
-**Last updated:** 2026-11-30 by Claude Code
+**Last updated:** 2026-12-02 by Claude Code
 
 Any AI tool can read this and carry on. Keep it short, and replace old state rather than adding to it.
 
@@ -10,7 +10,8 @@ Tony's shared portfolio "database": one file per piece of work, feeding both ant
 
 ## Where things stand
 
-- 40 entries. `personal` (36): the 13 work samples, plus the 23 Kepro and Science pieces from the old anthonyrosen.com portfolio with all their images (about 76 MB in `media/`). `solid` (4): the tonyissolid.com case studies. Text was copied as-is from the sites and from Tony's "two-way index" design.
+- 40 entries. `personal` (36): the 13 work samples, plus the 23 Kepro and Science pieces from the old anthonyrosen.com portfolio with all their images (about 76 MB in `media/`). `solid` (37): the 4 tonyissolid.com case studies plus 33 pieces of work that back them (all but the three Instagram/no-image Bivy pieces). Each case study lists its pieces in `overrides.solid.work`. Text was copied as-is from the sites and from Tony's "two-way index" design.
+- 2026-12-02: tonyissolid.com's new agency-style Work pages (case study pages + deliverables gallery) read these. Branch `claude/project-thread-kdrx1i`, PR open; merge it before or with the solid site PR.
 - anthonyrosen.com's work samples and new portfolio page, and tonyissolid.com's case studies, read from here (pull requests open on both sites).
 - `media/` also holds images no entry uses yet (RxExplorer, two Science images). They're kept on purpose.
 
