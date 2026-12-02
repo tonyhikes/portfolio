@@ -24,7 +24,14 @@
 	"overrides": {
 		"solid": {
 			"area": "Outdoor product marketing",
-			"areaHref": "/services#product-marketing"
+			"areaHref": "/services#product-marketing",
+			"work": [
+				"founder-story-video",
+				"product-explainer-video",
+				"3d-product-visualization",
+				"user-interview-video",
+				"social-short-video"
+			]
 		}
 	}
 }

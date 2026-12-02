@@ -24,7 +24,26 @@
 	"overrides": {
 		"solid": {
 			"area": "Proposals & operations",
-			"areaHref": "/services#proposals"
+			"areaHref": "/services#proposals",
+			"work": [
+				"powerpoint-presentations",
+				"annual-reports",
+				"infographics",
+				"covers",
+				"call-outs",
+				"graphs-and-demographics",
+				"timelines",
+				"maps",
+				"org-charts",
+				"flow-charts",
+				"story-flows",
+				"forms-and-applications",
+				"whitepaper",
+				"pfizer-healthy-living",
+				"hcqu-fact-sheets",
+				"eap-promos",
+				"newsletters"
+			]
 		}
 	}
 }

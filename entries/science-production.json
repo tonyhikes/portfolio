@@ -24,7 +24,15 @@
 	"overrides": {
 		"solid": {
 			"area": "Proposals & operations",
-			"areaHref": "/services#proposals"
+			"areaHref": "/services#proposals",
+			"work": [
+				"science-weekly-journals",
+				"science-publishing-workflow",
+				"science-production-scale",
+				"science-magazine-app",
+				"science-magazine-cover",
+				"science-feature-spreads"
+			]
 		}
 	}
 }
